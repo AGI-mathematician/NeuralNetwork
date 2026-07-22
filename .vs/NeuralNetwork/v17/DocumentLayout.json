@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elmat\\source\\repos\\NeuralNetwork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA67F92-90CD-49C8-91E4-C29D4CF8D708}|NeuralNetwork.csproj|c:\\users\\elmat\\source\\repos\\neuralnetwork\\neuralnetwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA67F92-90CD-49C8-91E4-C29D4CF8D708}|NeuralNetwork.csproj|solutionrelative:neuralnetwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA67F92-90CD-49C8-91E4-C29D4CF8D708}|NeuralNetwork.csproj|c:\\users\\elmat\\source\\repos\\neuralnetwork\\layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA67F92-90CD-49C8-91E4-C29D4CF8D708}|NeuralNetwork.csproj|solutionrelative:layer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA67F92-90CD-49C8-91E4-C29D4CF8D708}|NeuralNetwork.csproj|c:\\users\\elmat\\source\\repos\\neuralnetwork\\neuron.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA67F92-90CD-49C8-91E4-C29D4CF8D708}|NeuralNetwork.csproj|solutionrelative:neuron.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BA67F92-90CD-49C8-91E4-C29D4CF8D708}|NeuralNetwork.csproj|c:\\users\\elmat\\source\\repos\\neuralnetwork\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BA67F92-90CD-49C8-91E4-C29D4CF8D708}|NeuralNetwork.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Layer.cs",
+              "DocumentMoniker": "C:\\Users\\elmat\\source\\repos\\NeuralNetwork\\Layer.cs",
+              "RelativeDocumentMoniker": "Layer.cs",
+              "ToolTip": "C:\\Users\\elmat\\source\\repos\\NeuralNetwork\\Layer.cs",
+              "RelativeToolTip": "Layer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T20:07:55.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NeuralNetwork.cs",
+              "DocumentMoniker": "C:\\Users\\elmat\\source\\repos\\NeuralNetwork\\NeuralNetwork.cs",
+              "RelativeDocumentMoniker": "NeuralNetwork.cs",
+              "ToolTip": "C:\\Users\\elmat\\source\\repos\\NeuralNetwork\\NeuralNetwork.cs",
+              "RelativeToolTip": "NeuralNetwork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T20:07:17.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Neuron.cs",
+              "DocumentMoniker": "C:\\Users\\elmat\\source\\repos\\NeuralNetwork\\Neuron.cs",
+              "RelativeDocumentMoniker": "Neuron.cs",
+              "ToolTip": "C:\\Users\\elmat\\source\\repos\\NeuralNetwork\\Neuron.cs",
+              "RelativeToolTip": "Neuron.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T06:20:58.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\elmat\\source\\repos\\NeuralNetwork\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\elmat\\source\\repos\\NeuralNetwork\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T06:10:55.629Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
